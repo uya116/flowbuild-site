@@ -1,0 +1,15 @@
+.page-shell { width: min(720px, calc(100% - 40px)); margin: 0 auto; }
+.page-header { padding: 56px 0 28px; }
+.page-header h1 { margin: 0 0 14px; font-size: clamp(30px, 6vw, 44px); letter-spacing: -.04em; line-height: 1.3; }
+.page-header p { margin: 0; color: var(--body); font-size: 16px; line-height: 1.9; }
+.page-content { padding: 0 0 80px; }
+.page-section { padding: 28px 0; border-top: 1px solid var(--line); }
+.page-section h2 { margin: 0 0 14px; font-size: 20px; letter-spacing: -.02em; }
+.page-section p, .page-section li { color: var(--body); font-size: 16px; line-height: 1.9; }
+.page-section p { margin: 0 0 14px; }
+.page-section p:last-child { margin-bottom: 0; }
+.page-section a, .page-links a { color: #0369a1; text-decoration: underline; text-underline-offset: 3px; }
+.page-links { display: flex; flex-wrap: wrap; gap: 20px; font-size: 14px; }
+.draft-notice { margin: 24px 0 0; padding: 14px 16px; border: 1px solid #b45309; border-radius: 10px; color: #78350f; background: #fffbeb; font-size: 14px; line-height: 1.7; }
+.page-footer { padding: 28px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.page-footer a { color: #0369a1; text-decoration: underline; text-underline-offset: 3px; }
